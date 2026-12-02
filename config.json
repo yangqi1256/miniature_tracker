@@ -1,0 +1,51 @@
+{
+  "country": "BE",
+  "sizes": [
+    "2y/92cm",
+    "3y/98cm"
+  ],
+  "include_size_ranges": true,
+  "collections": [
+    "all"
+  ],
+  "min_discount_good": 30,
+  "min_discount_great": 50,
+  "target_prices": {
+    "suit": 110,
+    "jacket": 75,
+    "pants": 55,
+    "fleece": 35,
+    "base": 18,
+    "swim": 20,
+    "accessory": 15,
+    "other": 30
+  },
+  "watchlist": [
+    "matwisti",
+    "matwilbo",
+    "matwanni",
+    "matarno"
+  ],
+  "exclude_keywords": [],
+  "free_shipping_threshold": 70,
+  "db": "miniature_prices.db",
+  "report_html": "miniature_report.html",
+  "report_csv": "miniature_report.csv",
+  "request_delay_sec": 1.5,
+  "notify": {
+    "ntfy_topic": "",
+    "telegram_bot_token": "",
+    "telegram_chat_id": "",
+    "serverchan_key": "",
+    "webhook_url": ""
+  },
+  "email": {
+    "to": "yangqi1256@gmail.com",
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 465,
+    "smtp_user": "",
+    "smtp_password": "",
+    "send_daily": true,
+    "attach_report": true
+  }
+}
